@@ -1,4 +1,4 @@
-FROM docker.io/golang:latest AS builder
+FROM docker.io/golang:1.27-alpine AS builder
 
 WORKDIR /app
 
